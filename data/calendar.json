@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "entries": [
   {"release_date": "2026-11-02", "maker": "トヨタ", "model": "RAV4", "change": "一部改良（マルチテレインセレクト採用）", "price": "454万9,600円〜495万円", "source_url": "https://global.toyota/jp/newsroom/toyota/44936457.html"},
   {"release_date": "2026-11-05", "maker": "日産", "model": "セレナ", "change": "一部仕様変更・特別仕様車「Black Edition」設定", "price": "278万9,600円〜479万7,100円", "source_url": "https://global.nissannews.com/ja-JP/releases/261105-01-j"},
@@ -39,6 +39,7 @@
   {"release_date": "発売日未発表（2026-12-17 発表）", "maker": "スバル", "model": "BRZ「Cup Car Basic」", "change": "改良（レース参戦用車両・6速AT車を追加）", "price": "377万7,400円〜410万7,400円", "source_url": "https://www.subaru.co.jp/news/2026_12_17_115419/"},
   {"release_date": "2026-12-18", "maker": "光岡自動車", "model": "M55 RS TYPE-B（10台限定・6速MT）", "change": "特別仕様車", "price": "830万5,000円", "source_url": "https://mitsuoka-global.com/info/2026_3725/"},
   {"release_date": "2026-12-18", "maker": "ジープ", "model": "ラングラー Moab 392（左ハンドル）", "change": "特別仕様車（6.4L V8・米国製乗用車の認定制度で導入）", "price": "1,850万円", "source_url": "https://www.stellantis.jp/news/20261217_jeep_wrangler_moab_392"},
-  {"release_date": "2027年（予定）", "maker": "日産", "model": "パトロール", "change": "新型（日本仕様を2027年1月の東京オートサロンに展示）", "price": "未発表", "source_url": "https://global.nissannews.com/ja-JP/releases/261217-01-j"}
+  {"release_date": "2027年（予定）", "maker": "日産", "model": "パトロール", "change": "新型（日本仕様を2027年1月の東京オートサロンに展示）", "price": "未発表", "source_url": "https://global.nissannews.com/ja-JP/releases/261217-01-j"},
+  {"release_date": "2027-01-下旬（受注開始予定）", "maker": "スバル", "model": "クロストレック tb（Touring／Touring EX）", "change": "新グレード系（1.8L直噴ターボ・AWD、東京オートサロン2027でプロトタイプ初展示）", "price": "未発表", "source_url": "https://www.subaru.jp/crosstrek-tb/"}
  ]
 }
