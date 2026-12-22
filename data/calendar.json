@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "entries": [
   {"release_date": "2026-11-02", "maker": "トヨタ", "model": "RAV4", "change": "一部改良（マルチテレインセレクト採用）", "price": "454万9,600円〜495万円", "source_url": "https://global.toyota/jp/newsroom/toyota/44936457.html"},
   {"release_date": "2026-11-05", "maker": "日産", "model": "セレナ", "change": "一部仕様変更・特別仕様車「Black Edition」設定", "price": "278万9,600円〜479万7,100円", "source_url": "https://global.nissannews.com/ja-JP/releases/261105-01-j"},
@@ -22,7 +22,6 @@
   {"release_date": "発売日未発表（2026-11-20 世界初公開）", "maker": "ホンダ", "model": "AVANCIER（アヴァンシア）", "change": "新型（3列SUV・日本などアジアで順次発売予定）", "price": "未発表", "source_url": "https://global.honda/jp/news/2026/4261120.html"},
   {"release_date": "発売日未発表（2026-11-19 発表・11-29まで抽選申込）", "maker": "スバル", "model": "アセント（150台限定・左ハンドル）", "change": "日本導入（米国生産の3列SUV）", "price": "770万円", "source_url": "https://www.subaru.co.jp/news/2026_11_19_153939/"},
   {"release_date": "2026-12-23", "maker": "トヨタ", "model": "カムリ", "change": "新型（米国ケンタッキー工場製）", "price": "リリースに記載なし", "source_url": "https://global.toyota/jp/newsroom/toyota/44987379.html"},
-  {"release_date": "2026-10-23", "maker": "ホンダ", "model": "ヴェゼル", "change": "マイナーモデルチェンジ", "price": "277万7,500円〜388万5,200円", "source_url": "https://global.honda/jp/news/2026/4261022-vezel.html"},
   {"release_date": "2026-12-07", "maker": "レクサス", "model": "NX", "change": "新型モデル（ハイブリッドシステム一新・内外装刷新）", "price": "700万円〜860万円", "source_url": "https://global.toyota/jp/newsroom/lexus/45018508.html"},
   {"release_date": "2027年から生産予定（2026-11-26 正式発表）", "maker": "光岡自動車", "model": "LA1", "change": "新型（2人乗りFR・2027〜2028年で計200台生産予定）", "price": "649万円〜683万1,000円", "source_url": "https://www.mitsuoka-motor.com/lineup/la1/"},
   {"release_date": "2026-11-19", "maker": "三菱", "model": "デリカD:5 CHAMONIX（シャモニー）", "change": "特別仕様車", "price": "501万500円", "source_url": "https://www.mitsubishi-motors.com/jp/newsroom/newsrelease/2026/20261119_1.html"},
@@ -41,6 +40,8 @@
   {"release_date": "2026-12-18", "maker": "ジープ", "model": "ラングラー Moab 392（左ハンドル）", "change": "特別仕様車（6.4L V8・米国製乗用車の認定制度で導入）", "price": "1,850万円", "source_url": "https://www.stellantis.jp/news/20261217_jeep_wrangler_moab_392"},
   {"release_date": "2027年（予定）", "maker": "日産", "model": "パトロール", "change": "新型（日本仕様を2027年1月の東京オートサロンに展示）", "price": "未発表", "source_url": "https://global.nissannews.com/ja-JP/releases/261217-01-j"},
   {"release_date": "2027-01-下旬（受注開始予定）", "maker": "スバル", "model": "クロストレック tb（Touring／Touring EX）", "change": "新グレード系（1.8L直噴ターボ・AWD、東京オートサロン2027でプロトタイプ初展示）", "price": "未発表", "source_url": "https://www.subaru.jp/crosstrek-tb/"},
-  {"release_date": "2026-12-21", "maker": "スズキ", "model": "スペーシア／スペーシア カスタム／スペーシア ギア", "change": "一部仕様変更（ブラインドスポットモニター・降車時警報機能の設定、E10対応）・特別仕様車「HYBRID Gリミテッド」設定（車いす移動車は2027-01-18発売）", "price": "155万7,600円〜227万400円", "source_url": "https://www.suzuki.co.jp/release/a/2026/1221a/"}
+  {"release_date": "2026-12-21", "maker": "スズキ", "model": "スペーシア／スペーシア カスタム／スペーシア ギア", "change": "一部仕様変更（ブラインドスポットモニター・降車時警報機能の設定、E10対応）・特別仕様車「HYBRID Gリミテッド」設定（車いす移動車は2027-01-18発売）", "price": "155万7,600円〜227万400円", "source_url": "https://www.suzuki.co.jp/release/a/2026/1221a/"},
+  {"release_date": "2026-12-18", "maker": "アルファ ロメオ", "model": "JUNIOR Essenza with BONAVENTURA（50台限定）", "change": "限定車（JUNIOR Ibrida Premiumベース・ブレラ レッド、BEWITHオーディオ）", "price": "510万円", "source_url": "https://www.stellantis.jp/news/20261218_alfa_romeo_junior_hybrid_with_bonaventura"},
+  {"release_date": "2027-春ごろ（予定）", "maker": "ダイハツ", "model": "軽自動車の新モデル（車名未発表）", "change": "新型（軽自動車用ストロングハイブリッド「e-SMART HYBRID」搭載、2026-12-22 概要公表）", "price": "未発表", "source_url": "https://www.daihatsu.com/jp/news/2026/20261222-1.html"}
  ]
 }
