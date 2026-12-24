@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "entries": [
   {"release_date": "2026-11-02", "maker": "トヨタ", "model": "RAV4", "change": "一部改良（マルチテレインセレクト採用）", "price": "454万9,600円〜495万円", "source_url": "https://global.toyota/jp/newsroom/toyota/44936457.html"},
   {"release_date": "2026-11-05", "maker": "日産", "model": "セレナ", "change": "一部仕様変更・特別仕様車「Black Edition」設定", "price": "278万9,600円〜479万7,100円", "source_url": "https://global.nissannews.com/ja-JP/releases/261105-01-j"},
@@ -42,6 +42,9 @@
   {"release_date": "2027-01-下旬（受注開始予定）", "maker": "スバル", "model": "クロストレック tb（Touring／Touring EX）", "change": "新グレード系（1.8L直噴ターボ・AWD、東京オートサロン2027でプロトタイプ初展示）", "price": "未発表", "source_url": "https://www.subaru.jp/crosstrek-tb/"},
   {"release_date": "2026-12-21", "maker": "スズキ", "model": "スペーシア／スペーシア カスタム／スペーシア ギア", "change": "一部仕様変更（ブラインドスポットモニター・降車時警報機能の設定、E10対応）・特別仕様車「HYBRID Gリミテッド」設定（車いす移動車は2027-01-18発売）", "price": "155万7,600円〜227万400円", "source_url": "https://www.suzuki.co.jp/release/a/2026/1221a/"},
   {"release_date": "2026-12-18", "maker": "アルファ ロメオ", "model": "JUNIOR Essenza with BONAVENTURA（50台限定）", "change": "限定車（JUNIOR Ibrida Premiumベース・ブレラ レッド、BEWITHオーディオ）", "price": "510万円", "source_url": "https://www.stellantis.jp/news/20261218_alfa_romeo_junior_hybrid_with_bonaventura"},
-  {"release_date": "2027-春ごろ（予定）", "maker": "ダイハツ", "model": "軽自動車の新モデル（車名未発表）", "change": "新型（軽自動車用ストロングハイブリッド「e-SMART HYBRID」搭載、2026-12-22 概要公表）", "price": "未発表", "source_url": "https://www.daihatsu.com/jp/news/2026/20261222-1.html"}
+  {"release_date": "2027-春ごろ（予定）", "maker": "ダイハツ", "model": "軽自動車の新モデル（車名未発表）", "change": "新型（軽自動車用ストロングハイブリッド「e-SMART HYBRID」搭載、2026-12-22 概要公表）", "price": "未発表", "source_url": "https://www.daihatsu.com/jp/news/2026/20261222-1.html"},
+  {"release_date": "2027-春（予定）", "maker": "ホンダ", "model": "PASSPORT TRAILSPORT ELITE", "change": "日本導入（米国生産の5人乗りSUV・3.5L V6、東京オートサロン2027に市販予定モデルを展示）", "price": "未発表", "source_url": "https://global.honda/jp/news/2026/c261222.html"},
+  {"release_date": "発売日未発表（2026-12-22 発表）", "maker": "ホンダ", "model": "シビック TYPE R", "change": "マイナーチェンジ（内外装のデザイン・質感を変更、東京オートサロン2027で日本初公開）", "price": "未発表", "source_url": "https://global.honda/jp/news/2026/c261222.html"},
+  {"release_date": "発売日未発表（2026-12-22 発表）", "maker": "ホンダ", "model": "HRC CIVIC TYPE R", "change": "市販予定モデル（東京オートサロン2027で世界初公開）", "price": "未発表", "source_url": "https://global.honda/jp/news/2026/c261222.html"}
  ]
 }
