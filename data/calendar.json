@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "entries": [
   {"release_date": "2026-11-02", "maker": "トヨタ", "model": "RAV4", "change": "一部改良（マルチテレインセレクト採用）", "price": "454万9,600円〜495万円", "source_url": "https://global.toyota/jp/newsroom/toyota/44936457.html"},
   {"release_date": "2026-11-05", "maker": "日産", "model": "セレナ", "change": "一部仕様変更・特別仕様車「Black Edition」設定", "price": "278万9,600円〜479万7,100円", "source_url": "https://global.nissannews.com/ja-JP/releases/261105-01-j"},
@@ -45,6 +45,8 @@
   {"release_date": "2027-春ごろ（予定）", "maker": "ダイハツ", "model": "軽自動車の新モデル（車名未発表）", "change": "新型（軽自動車用ストロングハイブリッド「e-SMART HYBRID」搭載、2026-12-22 概要公表）", "price": "未発表", "source_url": "https://www.daihatsu.com/jp/news/2026/20261222-1.html"},
   {"release_date": "2027-春（予定）", "maker": "ホンダ", "model": "PASSPORT TRAILSPORT ELITE", "change": "日本導入（米国生産の5人乗りSUV・3.5L V6、東京オートサロン2027に市販予定モデルを展示）", "price": "未発表", "source_url": "https://global.honda/jp/news/2026/c261222.html"},
   {"release_date": "発売日未発表（2026-12-22 発表）", "maker": "ホンダ", "model": "シビック TYPE R", "change": "マイナーチェンジ（内外装のデザイン・質感を変更、東京オートサロン2027で日本初公開）", "price": "未発表", "source_url": "https://global.honda/jp/news/2026/c261222.html"},
-  {"release_date": "発売日未発表（2026-12-22 発表）", "maker": "ホンダ", "model": "HRC CIVIC TYPE R", "change": "市販予定モデル（東京オートサロン2027で世界初公開）", "price": "未発表", "source_url": "https://global.honda/jp/news/2026/c261222.html"}
+  {"release_date": "発売日未発表（2026-12-22 発表）", "maker": "ホンダ", "model": "HRC CIVIC TYPE R", "change": "市販予定モデル（東京オートサロン2027で世界初公開）", "price": "未発表", "source_url": "https://global.honda/jp/news/2026/c261222.html"},
+  {"release_date": "発売日未発表（先行予約受付中）", "maker": "スバル", "model": "レヴォーグ 2.4Lモデル（STI Sport R）", "change": "改良モデル（2.4Lターボ車の先行予約を販売店で受付中。変更内容は未発表）", "price": "未発表", "source_url": "https://www.subaru.jp/levorg/"},
+  {"release_date": "発売日未発表（先行予約受付中）", "maker": "スバル", "model": "WRX S4", "change": "新型モデル（先行予約を販売店で受付中。現行モデルは生産終了で在庫対応のみ。変更内容は未発表）", "price": "未発表", "source_url": "https://www.subaru.jp/wrx-s4/"}
  ]
 }
